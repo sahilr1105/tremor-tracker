@@ -1,9 +1,12 @@
-# Before publishing
+# Before public release
 
-- [ ] Recover original firmware and confirm the STM32 model.
-- [ ] Verify sensor/input, ADC settings and actual sampling rate.
-- [ ] Add actual block diagram and hardware photo.
-- [ ] Confirm contributor names and publication rights.
-- [ ] Remove secrets, personal information and proprietary material.
-- [ ] Record build/run instructions and actual test evidence.
-- [ ] Add a license only if authorized to license the original work.
+- [x] Recover original STM32CubeIDE source archive.
+- [x] Identify MCU, ADC, SPI, OLED and motor interfaces from source.
+- [x] Prepare cleaned source package preserving original file bytes.
+- [ ] Import and commit the cleaned source tree.
+- [ ] Confirm contributor attribution and rights to publish group project code.
+- [ ] Verify Waveshare driver, font and bitmap redistribution permissions; retain ST/HAL/CMSIS notices.
+- [ ] Add actual schematic and photos if permission is available.
+- [ ] Build and record actual hardware test evidence.
+- [ ] Reconcile resume description with the recovered firmware.
+- [ ] Keep repository private until rights and content are reviewed.
