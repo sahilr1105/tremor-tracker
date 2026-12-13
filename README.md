@@ -1,7 +1,6 @@
 # Tremor Tracker — STM32 Embedded Signal Acquisition & Motor Control
 
 **Project contributor:** Sahil Ramteke  
-**Status:** Original STM32CubeIDE archive recovered and inspected; source package prepared for import. Build and hardware testing have not been independently repeated.
 
 ## Overview
 This academic embedded-systems prototype integrates analog signal acquisition, an OLED display and electromechanical actuation on an STM32F411RET6. The recovered firmware demonstrates ADC polling, SPI display control, GPIO stepper control and two timer-based PWM outputs. The exact sensor, mechanical assembly and clinical purpose are not established by the recovered source alone. This is not a validated medical device.
